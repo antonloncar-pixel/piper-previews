@@ -426,8 +426,11 @@ const DEMO = {
   "greeting": "<p>Hi there! I'm here to help you explore Dallas College's flexible and affordable programs. What are you hoping to study or achieve with your education?<\/p>"
  },
  "starters": [
-  "q1",
-  "q2"
+  "q3",
+  "q4",
+  "q5",
+  "q6",
+  "q7"
  ],
  "startersLabel": "Ask me things like:",
  "followLabel": "Suggested replies:",
@@ -862,7 +865,7 @@ const Piper = (() => {
   }
   function drawButtons(){
     btns.innerHTML = "";
-    DEMO.buttons.forEach(x => { const b = document.createElement("button"); b.className = "w-btn"; b.textContent = x.label; b.onclick = () => ask(x.ask); btns.appendChild(b); });
+    [].forEach(x => { const b = document.createElement("button"); b.className = "w-btn"; b.textContent = x.label; b.onclick = () => ask(x.ask); btns.appendChild(b); });
   }
 
   function userMsg(text){
